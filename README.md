@@ -1,26 +1,52 @@
 # Cowabunga Icon Themes
 
-A Cowabunga-format icon theme source containing **18 icon themes** (7,047 icons total). Add this raw JSON URL as a theme source in a compatible app:
+Icon theme source for Cowabunga-format apps. **32 themes.**
 
-```
-https://raw.githubusercontent.com/mohamed2014arrass-cyber/cowabunga-icon-themes/refs/heads/main/icon-themes.json
-```
+Paste this URL into your app's icon theme source:
+
+`https://raw.githubusercontent.com/mohamed2014arrass-cyber/cowabunga-icon-themes/refs/heads/main/icon-themes.json`
 
 ## Themes
 
-Vivacity, Lollipop, Harmony, Odysseus, Odysseus Dark, Simplest, Felicity Pro, Alive, BlackOrs, BlackWarm, Compacticons, Compacticons White, Fika, Glitter, Mirage, Miso, modernOS, Skyres.
-
-## How it works
-
-- `icon-themes.json` is the theme index in the official Cowabunga explore-repo schema (`name`, `description`, `url`, `preview`, `contact`, `version`).
-- The 7 official themes link directly to the [Cowabunga explore repo](https://github.com/leminlimez/Cowabunga-explore-repo) on GitHub (permanent links).
-- The 11 additional themes are currently hosted on temporary file links that **expire around 2026-12-21 01:36 (Asia/Riyadh)**. After that, those 11 themes will stop downloading until their zip/preview files are re-hosted permanently (for example, by uploading them into this repository under `icon-themes/` and `icon-theme-previews/` and switching the JSON to relative paths). The 7 official themes keep working.
+- **Vivacity** — A Vibrant Theme to Light up Your Device!
+- **Lollipop** — 185 icons. From the Cowabunga explore repo.
+- **Harmony** — 148 icons. From the Cowabunga explore repo.
+- **Odysseus** — 189 icons. From the Cowabunga explore repo.
+- **Odysseus Dark** — 209 icons. From the Cowabunga explore repo.
+- **Simplest** — 426 icons. From the Cowabunga explore repo.
+- **Felicity Pro** — 990 icons. From the Cowabunga explore repo.
+- **Alive** — 968 icons. From Dino's Cowabunga Theme Pack.
+- **BlackOrs** — 288 icons. From Dino's Cowabunga Theme Pack.
+- **BlackWarm** — 510 icons. From Dino's Cowabunga Theme Pack.
+- **Compacticons** — 472 icons. From Dino's Cowabunga Theme Pack.
+- **Compacticons White** — 472 icons. From Dino's Cowabunga Theme Pack.
+- **Fika** — 105 icons. From Dino's Cowabunga Theme Pack.
+- **Glitter** — 352 icons. From Dino's Cowabunga Theme Pack.
+- **Mirage** — 536 icons. From Dino's Cowabunga Theme Pack.
+- **Miso** — 613 icons. From Dino's Cowabunga Theme Pack.
+- **modernOS** — 233 icons. From Dino's Cowabunga Theme Pack.
+- **Skyres** — 145 icons. From Dino's Cowabunga Theme Pack.
+- **Felicity Mono** — 990 icons. Monochrome edition of Felicity Pro, recolored for this pack.
+- **Felicity Midnight** — 990 icons. Midnight blue duotone edition of Felicity Pro, recolored for this pack.
+- **Alive Noir** — 968 icons. Dark desaturated edition of Alive, recolored for this pack.
+- **Alive Sunset** — 968 icons. Warm sunset edition of Alive, recolored for this pack.
+- **Miso Pastel** — 613 icons. Soft pastel edition of Miso, recolored for this pack.
+- **Mirage Ocean** — 536 icons. Ocean teal duotone edition of Mirage, recolored for this pack.
+- **BlackWarm Sepia** — 510 icons. Sepia edition of BlackWarm, recolored for this pack.
+- **Compacticons Neon** — 472 icons. Neon saturated edition of Compacticons, recolored for this pack.
+- **Simplest Inverted** — 426 icons. Inverted edition of Simplest, recolored for this pack.
+- **Glitter Rose** — 352 icons. Rose duotone edition of Glitter, recolored for this pack.
+- **modernOS Graphite** — 233 icons. Graphite monochrome edition of modernOS, recolored for this pack.
+- **Vivacity Candy** — 206 icons. Candy saturated edition of Vivacity, recolored for this pack.
+- **Odysseus Forest** — 189 icons. Forest green duotone edition of Odysseus, recolored for this pack.
+- **Skyres Ice** — 145 icons. Icy blue edition of Skyres, recolored for this pack.
 
 ## Credits
 
-- Vivacity, Lollipop, Harmony — @Thenatis1, via the Cowabunga explore/theme repos.
-- Odysseus, Odysseus Dark, Simplest — @daddykool666, via the same repos.
-- Felicity Pro — @xerusdesign, via the same repos.
-- Alive, BlackOrs, BlackWarm, Compacticons, Compacticons White, Fika, Glitter, Mirage, Miso, modernOS, Skyres — from [Dino's Cowabunga Theme Pack](https://github.com/arionukshini/Dinos-Cowabunga-Theme-Pack) by @arionukshini, converted to the official Cowabunga icon convention (256×256 PNG, `bundleid-large.png`).
+- Vivacity, Lollipop, Harmony by @Thenatis1; Odysseus, Odysseus Dark, Simplest by @daddykool666; Felicity Pro by @xerusdesign — via the leminlimez/sourcelocation Cowabunga explore repos.
+- Alive, BlackOrs, BlackWarm, Compacticons, Compacticons White, Fika, Glitter, Mirage, Miso, modernOS, Skyres — from Dino's Cowabunga Theme Pack by @arionukshini, converted to 256x256 bundle-ID PNG format.
+- The remaining themes are recolored editions of the themes above, made for this pack.
 
-All themes remain the work of their original authors; this repository only repackages them into a single Cowabunga-compatible source.
+## Note
+
+Download links for the converted and recolored themes are temporary and expire about 48 hours after each upload (current batch: 2026-12-21 ~01:57 Asia/Riyadh). The 7 official themes use stable GitHub links. For permanence, host the theme zips in this repository and switch entries to relative paths.
