@@ -1,10 +1,12 @@
 # Cowabunga Icon Themes
 
-Icon theme source for Cowabunga-format apps. **32 themes.**
+Icon theme source for Cowabunga-format apps: **37 themes**.
 
-Paste this URL into your app's icon theme source:
+Add this URL as the theme source in your app:
 
-`https://raw.githubusercontent.com/mohamed2014arrass-cyber/cowabunga-icon-themes/refs/heads/main/icon-themes.json`
+```
+https://raw.githubusercontent.com/mohamed2014arrass-cyber/cowabunga-icon-themes/refs/heads/main/icon-themes.json
+```
 
 ## Themes
 
@@ -40,13 +42,19 @@ Paste this URL into your app's icon theme source:
 - **Vivacity Candy** — 206 icons. Candy saturated edition of Vivacity, recolored for this pack.
 - **Odysseus Forest** — 189 icons. Forest green duotone edition of Odysseus, recolored for this pack.
 - **Skyres Ice** — 145 icons. Icy blue edition of Skyres, recolored for this pack.
+- **Okapi LineX** — 190 icons. LineX/LineBit-style SnowBoard theme converted by JustAnOkapi (Okapi-Icons-Bulk, Unlicense).
+- **Translucent** — 155 icons. See your wallpaper through your app icons. Community WinterBoard theme by subordination (MIT).
+- **NightLight** — 110 icons. Colorful theme for dark wallpapers by YungSpecht (NightLight).
+- **ClassicLook** — 108 icons. iOS 6-style icons by MariahWest (ClassicLook).
+- **iOS 7 Classic** — 59 icons. iOS 7 icons for modern iOS by smartiphone7 (ios-7-theme).
 
 ## Credits
 
-- Vivacity, Lollipop, Harmony by @Thenatis1; Odysseus, Odysseus Dark, Simplest by @daddykool666; Felicity Pro by @xerusdesign — via the leminlimez/sourcelocation Cowabunga explore repos.
-- Alive, BlackOrs, BlackWarm, Compacticons, Compacticons White, Fika, Glitter, Mirage, Miso, modernOS, Skyres — from Dino's Cowabunga Theme Pack by @arionukshini, converted to 256x256 bundle-ID PNG format.
-- The remaining themes are recolored editions of the themes above, made for this pack.
+- Vivacity, Lollipop, Harmony by @Thenatis1; Odysseus, Odysseus Dark, Simplest by @daddykool666; Felicity Pro by @xerusdesign (via the Cowabunga explore repo).
+- Alive, BlackOrs, BlackWarm, Compacticons, Compacticons White, Fika, Glitter, Mirage, Miso, modernOS, Skyres from Dino's Cowabunga Theme Pack by @arionukshini.
+- Recolored editions (Mono, Midnight, Noir, Sunset, Pastel, Ocean, Sepia, Neon, Inverted, Rose, Graphite, Candy, Forest, Ice) made for this pack from the themes above.
+- Okapi LineX by @JustAnOkapi (Unlicense); Translucent by @subordination (MIT); NightLight by @YungSpecht; ClassicLook by @MariahWest; iOS 7 Classic by @smartiphone7.
 
 ## Note
 
-Download links for the converted and recolored themes are temporary and expire about 48 hours after each upload (current batch: 2026-12-21 ~01:57 Asia/Riyadh). The 7 official themes use stable GitHub links. For permanence, host the theme zips in this repository and switch entries to relative paths.
+Download links for themes other than the 7 official ones are temporary and expire **2026-12-21 ~02:18 Asia/Riyadh**. Re-hosting the zips in this repository would make them permanent.
