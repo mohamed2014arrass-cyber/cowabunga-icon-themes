@@ -468,5 +468,75 @@
       "GitHub": "@mohamed2014arrass-cyber"
     },
     "version": "1.0"
+  },
+  {
+    "name": "FrozenCrystal",
+    "description": "1089 icons. Frozen Crystal theme converted from Nexus repo (com.ultrateam.frozencrystal).",
+    "url": "icon-themes/FrozenCrystal.zip",
+    "preview": "icon-theme-previews/FrozenCrystal.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "ChristmasLuxury",
+    "description": "1089 icons. Christmas Luxury theme converted from Nexus repo (com.ultrateam.christmasluxury).",
+    "url": "icon-themes/ChristmasLuxury.zip",
+    "preview": "icon-theme-previews/ChristmasLuxury.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Pine",
+    "description": "1091 icons. Pine theme converted from Nexus repo (com.ultrateam.pine).",
+    "url": "icon-themes/Pine.zip",
+    "preview": "icon-theme-previews/Pine.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Crazy",
+    "description": "247 icons. Crazy theme converted from Nexus repo (com.le1onardo.crazy).",
+    "url": "icon-themes/Crazy.zip",
+    "preview": "icon-theme-previews/Crazy.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "CrazyColor",
+    "description": "236 icons. Crazy Color theme converted from Nexus repo (com.le1onardo.crazycolor).",
+    "url": "icon-themes/CrazyColor.zip",
+    "preview": "icon-theme-previews/CrazyColor.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "JOKER",
+    "description": "205 icons. JOKER theme converted from Nexus repo (com.le1onardo.joker).",
+    "url": "icon-themes/JOKER.zip",
+    "preview": "icon-theme-previews/JOKER.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "MFARed",
+    "description": "257 icons. MFA Red theme converted from Nexus repo (com.ultrateam.mfared).",
+    "url": "icon-themes/MFARed.zip",
+    "preview": "icon-theme-previews/MFARed.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
   }
 ]
