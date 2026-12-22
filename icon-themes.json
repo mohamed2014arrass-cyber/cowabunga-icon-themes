@@ -1,542 +1,542 @@
 [
   {
     "name": "Vivacity",
-    "description": "A Vibrant Theme to Light up Your Device!",
+    "description": "A Vibrant Theme to Light up Your Device!. 371 icons. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Vivacity.zip",
     "preview": "icon-theme-previews/Vivacity.png",
     "contact": {
       "Twitter": "@Thenatis1"
     },
-    "version": "2.1"
+    "version": "2.2"
   },
   {
     "name": "Lollipop",
-    "description": "185 icons. From the Cowabunga explore repo.",
+    "description": "348 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Lollipop.zip",
     "preview": "icon-theme-previews/Lollipop.png",
     "contact": {
       "Twitter": "@Thenatis1"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Harmony",
-    "description": "148 icons. From the Cowabunga explore repo.",
+    "description": "322 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Harmony.zip",
     "preview": "icon-theme-previews/Harmony.png",
     "contact": {
       "Twitter": "@Thenatis1"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Odysseus",
-    "description": "189 icons. From the Cowabunga explore repo.",
+    "description": "357 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Odysseus.zip",
     "preview": "icon-theme-previews/Odysseus.png",
     "contact": {
       "Twitter": "@daddykool666"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Odysseus Dark",
-    "description": "209 icons. From the Cowabunga explore repo.",
+    "description": "377 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Odysseus-Dark.zip",
     "preview": "icon-theme-previews/Odysseus-Dark.png",
     "contact": {
       "Twitter": "@daddykool666"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Simplest",
-    "description": "426 icons. From the Cowabunga explore repo.",
+    "description": "590 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Simplest.zip",
     "preview": "icon-theme-previews/Simplest.png",
     "contact": {
       "Twitter": "@daddykool666"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Felicity Pro",
-    "description": "990 icons. From the Cowabunga explore repo.",
+    "description": "1143 icons. From the Cowabunga explore repo. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Felicity-Pro.zip",
     "preview": "icon-theme-previews/Felicity-Pro.png",
     "contact": {
       "Twitter": "@xerusdesign"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Alive",
-    "description": "968 icons. From Dino's Cowabunga Theme Pack.",
+    "description": "1120 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Alive.zip",
     "preview": "icon-theme-previews/Alive.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.3.1"
-  },
-  {
-    "name": "BlackOrs",
-    "description": "288 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/BlackOrs.zip",
-    "preview": "icon-theme-previews/BlackOrs.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.7"
-  },
-  {
-    "name": "BlackWarm",
-    "description": "510 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/BlackWarm.zip",
-    "preview": "icon-theme-previews/BlackWarm.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.2.2"
-  },
-  {
-    "name": "Compacticons",
-    "description": "472 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Compacticons.zip",
-    "preview": "icon-theme-previews/Compacticons.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "Compacticons White",
-    "description": "472 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Compacticons-White.zip",
-    "preview": "icon-theme-previews/Compacticons-White.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "Fika",
-    "description": "105 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Fika.zip",
-    "preview": "icon-theme-previews/Fika.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "Glitter",
-    "description": "352 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Glitter.zip",
-    "preview": "icon-theme-previews/Glitter.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0.1"
-  },
-  {
-    "name": "Mirage",
-    "description": "536 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Mirage.zip",
-    "preview": "icon-theme-previews/Mirage.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "Miso",
-    "description": "613 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Miso.zip",
-    "preview": "icon-theme-previews/Miso.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "modernOS",
-    "description": "233 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/modernOS.zip",
-    "preview": "icon-theme-previews/modernOS.png",
-    "contact": {
-      "GitHub": "@arionukshini"
-    },
-    "version": "1.0"
-  },
-  {
-    "name": "Skyres",
-    "description": "145 icons. From Dino's Cowabunga Theme Pack.",
-    "url": "icon-themes/Skyres.zip",
-    "preview": "icon-theme-previews/Skyres.png",
     "contact": {
       "GitHub": "@arionukshini"
     },
     "version": "1.1"
   },
   {
+    "name": "BlackOrs",
+    "description": "456 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/BlackOrs.zip",
+    "preview": "icon-theme-previews/BlackOrs.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.8"
+  },
+  {
+    "name": "BlackWarm",
+    "description": "669 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/BlackWarm.zip",
+    "preview": "icon-theme-previews/BlackWarm.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Compacticons",
+    "description": "631 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Compacticons.zip",
+    "preview": "icon-theme-previews/Compacticons.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Compacticons White",
+    "description": "631 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Compacticons-White.zip",
+    "preview": "icon-theme-previews/Compacticons-White.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Fika",
+    "description": "275 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Fika.zip",
+    "preview": "icon-theme-previews/Fika.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Glitter",
+    "description": "523 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Glitter.zip",
+    "preview": "icon-theme-previews/Glitter.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Mirage",
+    "description": "696 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Mirage.zip",
+    "preview": "icon-theme-previews/Mirage.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Miso",
+    "description": "775 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Miso.zip",
+    "preview": "icon-theme-previews/Miso.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "modernOS",
+    "description": "396 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/modernOS.zip",
+    "preview": "icon-theme-previews/modernOS.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.1"
+  },
+  {
+    "name": "Skyres",
+    "description": "315 icons. From Dino's Cowabunga Theme Pack. Expanded with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Skyres.zip",
+    "preview": "icon-theme-previews/Skyres.png",
+    "contact": {
+      "GitHub": "@arionukshini"
+    },
+    "version": "1.2"
+  },
+  {
     "name": "Felicity Mono",
-    "description": "990 icons. Monochrome edition of Felicity Pro, recolored for this pack.",
+    "description": "1143 icons. Monochrome edition of Felicity Pro, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Felicity-Mono.zip",
     "preview": "icon-theme-previews/Felicity-Mono.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Felicity Midnight",
-    "description": "990 icons. Midnight blue duotone edition of Felicity Pro, recolored for this pack.",
+    "description": "1143 icons. Midnight blue duotone edition of Felicity Pro, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Felicity-Midnight.zip",
     "preview": "icon-theme-previews/Felicity-Midnight.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Alive Noir",
-    "description": "968 icons. Dark desaturated edition of Alive, recolored for this pack.",
+    "description": "1120 icons. Dark desaturated edition of Alive, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Alive-Noir.zip",
     "preview": "icon-theme-previews/Alive-Noir.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Alive Sunset",
-    "description": "968 icons. Warm sunset edition of Alive, recolored for this pack.",
+    "description": "1120 icons. Warm sunset edition of Alive, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Alive-Sunset.zip",
     "preview": "icon-theme-previews/Alive-Sunset.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Miso Pastel",
-    "description": "613 icons. Soft pastel edition of Miso, recolored for this pack.",
+    "description": "775 icons. Soft pastel edition of Miso, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Miso-Pastel.zip",
     "preview": "icon-theme-previews/Miso-Pastel.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Mirage Ocean",
-    "description": "536 icons. Ocean teal duotone edition of Mirage, recolored for this pack.",
+    "description": "696 icons. Ocean teal duotone edition of Mirage, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Mirage-Ocean.zip",
     "preview": "icon-theme-previews/Mirage-Ocean.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "BlackWarm Sepia",
-    "description": "510 icons. Sepia edition of BlackWarm, recolored for this pack.",
+    "description": "669 icons. Sepia edition of BlackWarm, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/BlackWarm-Sepia.zip",
     "preview": "icon-theme-previews/BlackWarm-Sepia.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Compacticons Neon",
-    "description": "472 icons. Neon saturated edition of Compacticons, recolored for this pack.",
+    "description": "631 icons. Neon saturated edition of Compacticons, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Compacticons-Neon.zip",
     "preview": "icon-theme-previews/Compacticons-Neon.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Simplest Inverted",
-    "description": "426 icons. Inverted edition of Simplest, recolored for this pack.",
+    "description": "590 icons. Inverted edition of Simplest, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Simplest-Inverted.zip",
     "preview": "icon-theme-previews/Simplest-Inverted.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Glitter Rose",
-    "description": "352 icons. Rose duotone edition of Glitter, recolored for this pack.",
+    "description": "523 icons. Rose duotone edition of Glitter, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Glitter-Rose.zip",
     "preview": "icon-theme-previews/Glitter-Rose.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "modernOS Graphite",
-    "description": "233 icons. Graphite monochrome edition of modernOS, recolored for this pack.",
+    "description": "396 icons. Graphite monochrome edition of modernOS, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/modernOS-Graphite.zip",
     "preview": "icon-theme-previews/modernOS-Graphite.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Vivacity Candy",
-    "description": "206 icons. Candy saturated edition of Vivacity, recolored for this pack.",
+    "description": "371 icons. Candy saturated edition of Vivacity, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Vivacity-Candy.zip",
     "preview": "icon-theme-previews/Vivacity-Candy.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Odysseus Forest",
-    "description": "189 icons. Forest green duotone edition of Odysseus, recolored for this pack.",
+    "description": "357 icons. Forest green duotone edition of Odysseus, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Odysseus-Forest.zip",
     "preview": "icon-theme-previews/Odysseus-Forest.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Skyres Ice",
-    "description": "145 icons. Icy blue edition of Skyres, recolored for this pack.",
+    "description": "315 icons. Icy blue edition of Skyres, recolored for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Skyres-Ice.zip",
     "preview": "icon-theme-previews/Skyres-Ice.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Okapi LineX",
-    "description": "190 icons. LineX/LineBit-style SnowBoard theme converted by JustAnOkapi (Okapi-Icons-Bulk, Unlicense).",
+    "description": "363 icons. LineX/LineBit-style SnowBoard theme converted by JustAnOkapi (Okapi-Icons-Bulk, Unlicense). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Okapi-LineX.zip",
     "preview": "icon-theme-previews/Okapi-LineX.png",
     "contact": {
       "GitHub": "@JustAnOkapi"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Translucent",
-    "description": "155 icons. See your wallpaper through your app icons. Community WinterBoard theme by subordination (MIT).",
+    "description": "338 icons. See your wallpaper through your app icons. Community WinterBoard theme by subordination (MIT). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Translucent.zip",
     "preview": "icon-theme-previews/Translucent.png",
     "contact": {
       "GitHub": "@subordination"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "NightLight",
-    "description": "110 icons. Colorful theme for dark wallpapers by YungSpecht (NightLight).",
+    "description": "288 icons. Colorful theme for dark wallpapers by YungSpecht (NightLight). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/NightLight.zip",
     "preview": "icon-theme-previews/NightLight.png",
     "contact": {
       "GitHub": "@YungSpecht"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "ClassicLook",
-    "description": "108 icons. iOS 6-style icons by MariahWest (ClassicLook).",
+    "description": "287 icons. iOS 6-style icons by MariahWest (ClassicLook). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/ClassicLook.zip",
     "preview": "icon-theme-previews/ClassicLook.png",
     "contact": {
       "GitHub": "@MariahWest"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "iOS 7 Classic",
-    "description": "59 icons. iOS 7 icons for modern iOS by smartiphone7 (ios-7-theme).",
+    "description": "236 icons. iOS 7 icons for modern iOS by smartiphone7 (ios-7-theme). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/iOS-7-Classic.zip",
     "preview": "icon-theme-previews/iOS-7-Classic.png",
     "contact": {
       "GitHub": "@smartiphone7"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "NoirGloss",
-    "description": "979 icons. Original glossy dark circular icons with sparkle highlight, made for this pack.",
+    "description": "1126 icons. Original glossy dark circular icons with sparkle highlight, made for this pack. Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/NoirGloss.zip",
     "preview": "icon-theme-previews/NoirGloss.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Elite13",
-    "description": "359 icons. Converted from Elite 13 jailbreak theme (.deb) sent by Muhamed.",
+    "description": "531 icons. Converted from Elite 13 jailbreak theme (.deb) sent by Muhamed.",
     "url": "icon-themes/Elite13.zip",
     "preview": "icon-theme-previews/Elite13-preview.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "ViolaWhite",
-    "description": "1934 icons. Converted from free jailbreak theme (Havoc free repo).",
+    "description": "2088 icons. Converted from free jailbreak theme (Havoc free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/ViolaWhite.zip",
     "preview": "icon-theme-previews/ViolaWhite.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Goji",
-    "description": "511 icons. Converted from free jailbreak theme (Chariz free repo).",
+    "description": "673 icons. Converted from free jailbreak theme (Chariz free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Goji.zip",
     "preview": "icon-theme-previews/Goji.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Oxyg3n",
-    "description": "389 icons. Converted from free jailbreak theme (Havoc free repo).",
+    "description": "549 icons. Converted from free jailbreak theme (Havoc free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Oxyg3n.zip",
     "preview": "icon-theme-previews/Oxyg3n.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Emotive",
-    "description": "309 icons. Converted from free jailbreak theme (Chariz free repo).",
+    "description": "472 icons. Converted from free jailbreak theme (Chariz free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Emotive.zip",
     "preview": "icon-theme-previews/Emotive.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "CeramicPro",
-    "description": "303 icons. Converted from free jailbreak theme (Dynastic free repo).",
+    "description": "470 icons. Converted from free jailbreak theme (Dynastic free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/CeramicPro.zip",
     "preview": "icon-theme-previews/CeramicPro.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "DuoFree",
-    "description": "269 icons. Converted from free jailbreak theme (Chariz free repo).",
+    "description": "439 icons. Converted from free jailbreak theme (Chariz free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/DuoFree.zip",
     "preview": "icon-theme-previews/DuoFree.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "kindaStock",
-    "description": "255 icons. Converted from free jailbreak theme (Dynastic free repo).",
+    "description": "420 icons. Converted from free jailbreak theme (Dynastic free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/kindaStock.zip",
     "preview": "icon-theme-previews/kindaStock.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Beyaz",
-    "description": "216 icons. Converted from free jailbreak theme (Dynastic free repo).",
+    "description": "379 icons. Converted from free jailbreak theme (Dynastic free repo). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Beyaz.zip",
     "preview": "icon-theme-previews/Beyaz.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "FrozenCrystal",
-    "description": "1089 icons. Frozen Crystal theme converted from Nexus repo (com.ultrateam.frozencrystal).",
+    "description": "1218 icons. Frozen Crystal theme converted from Nexus repo (com.ultrateam.frozencrystal). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/FrozenCrystal.zip",
     "preview": "icon-theme-previews/FrozenCrystal.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "ChristmasLuxury",
-    "description": "1089 icons. Christmas Luxury theme converted from Nexus repo (com.ultrateam.christmasluxury).",
+    "description": "1218 icons. Christmas Luxury theme converted from Nexus repo (com.ultrateam.christmasluxury). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/ChristmasLuxury.zip",
     "preview": "icon-theme-previews/ChristmasLuxury.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Pine",
-    "description": "1091 icons. Pine theme converted from Nexus repo (com.ultrateam.pine).",
+    "description": "1219 icons. Pine theme converted from Nexus repo (com.ultrateam.pine). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Pine.zip",
     "preview": "icon-theme-previews/Pine.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "Crazy",
-    "description": "247 icons. Crazy theme converted from Nexus repo (com.le1onardo.crazy).",
+    "description": "414 icons. Crazy theme converted from Nexus repo (com.le1onardo.crazy). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/Crazy.zip",
     "preview": "icon-theme-previews/Crazy.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "CrazyColor",
-    "description": "236 icons. Crazy Color theme converted from Nexus repo (com.le1onardo.crazycolor).",
+    "description": "403 icons. Crazy Color theme converted from Nexus repo (com.le1onardo.crazycolor). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/CrazyColor.zip",
     "preview": "icon-theme-previews/CrazyColor.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "JOKER",
-    "description": "205 icons. JOKER theme converted from Nexus repo (com.le1onardo.joker).",
+    "description": "374 icons. JOKER theme converted from Nexus repo (com.le1onardo.joker). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/JOKER.zip",
     "preview": "icon-theme-previews/JOKER.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "name": "MFARed",
-    "description": "257 icons. MFA Red theme converted from Nexus repo (com.ultrateam.mfared).",
+    "description": "423 icons. MFA Red theme converted from Nexus repo (com.ultrateam.mfared). Expanded with Muhamed's own apps in the same style.",
     "url": "icon-themes/MFARed.zip",
     "preview": "icon-theme-previews/MFARed.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "1.0"
+    "version": "1.1"
   }
 ]
