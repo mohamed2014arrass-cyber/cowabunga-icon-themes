@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Nexa",
+    "description": "3068 icons. Free Android Nexa icon pack by @justnewdesigns converted to Cowabunga format (pastel squircle icons), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/Nexa.zip",
+    "preview": "icon-theme-previews/Nexa.png",
+    "contact": {
+      "Twitter": "@justnewdesigns"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "LuXFree",
+    "description": "457 icons. Free Android LuXFree icon pack by @justnewdesigns converted to Cowabunga format (dark saturated icons (free version)), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/LuXFree.zip",
+    "preview": "icon-theme-previews/LuXFree.png",
+    "contact": {
+      "Twitter": "@justnewdesigns"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "AlineYellow",
+    "description": "2096 icons. Free Android AlineYellow icon pack by @One4Studio converted to Cowabunga format (white/yellow linear icons on black), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/AlineYellow.zip",
+    "preview": "icon-theme-previews/AlineYellow.png",
+    "contact": {
+      "Twitter": "@One4Studio"
+    },
+    "version": "1.0"
+  }
+]
