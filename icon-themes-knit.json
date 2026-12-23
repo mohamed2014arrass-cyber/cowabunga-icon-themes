@@ -1,22 +1,12 @@
 [
   {
-    "name": "KnitYarnDark",
-    "description": "226 icons. Original 3D knitted-yarn style: dark blue-black knitted background with the app logo knitted in 3D on top, fully opaque (no white fill), covering Muhamed's own apps.",
-    "url": "icon-themes/KnitYarnDark.zip",
-    "preview": "icon-theme-previews/KnitYarnDark.png",
+    "name": "KnitYarnCutout",
+    "description": "226 icons. Original 3D knitted-yarn style: each app logo knitted huge on a flat near-black background so the icon square disappears into a dark wallpaper, fully opaque (no white fill), covering Muhamed's own apps.",
+    "url": "icon-themes/KnitYarnCutout.zip",
+    "preview": "icon-theme-previews/KnitYarnCutout.png",
     "contact": {
       "GitHub": "@mohamed2014arrass-cyber"
     },
-    "version": "3.1"
-  },
-  {
-    "name": "KnitYarnFull",
-    "description": "226 icons. Original 3D knitted-yarn style: full app-color knitted icon with the logo raised in contrasting knit, fully opaque (no white fill), covering Muhamed's own apps.",
-    "url": "icon-themes/KnitYarnFull.zip",
-    "preview": "icon-theme-previews/KnitYarnFull.png",
-    "contact": {
-      "GitHub": "@mohamed2014arrass-cyber"
-    },
-    "version": "3.1"
+    "version": "3.2"
   }
 ]
