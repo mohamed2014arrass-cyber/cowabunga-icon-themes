@@ -168,5 +168,45 @@
       "Twitter": "@sel6012000"
     },
     "version": "3.0"
+  },
+  {
+    "name": "Obsidian Glow",
+    "description": "234 icons (39 originals by @sel6012000 on X, completed with Muhamed's own apps in the same style). Converted to Cowabunga format.",
+    "url": "icon-themes/ObsidianGlow.zip",
+    "preview": "icon-theme-previews/ObsidianGlow.png",
+    "contact": {
+      "Twitter": "@sel6012000"
+    },
+    "version": "4.0"
+  },
+  {
+    "name": "PopJoy",
+    "description": "234 icons (40 originals by @sel6012000 on X, completed with Muhamed's own apps in the same style). Converted to Cowabunga format.",
+    "url": "icon-themes/PopJoy.zip",
+    "preview": "icon-theme-previews/PopJoy.png",
+    "contact": {
+      "Twitter": "@sel6012000"
+    },
+    "version": "4.0"
+  },
+  {
+    "name": "POP",
+    "description": "236 icons (40 originals by @sel6012000 on X, completed with Muhamed's own apps in the same style). Converted to Cowabunga format.",
+    "url": "icon-themes/POP.zip",
+    "preview": "icon-theme-previews/POP.png",
+    "contact": {
+      "Twitter": "@sel6012000"
+    },
+    "version": "4.0"
+  },
+  {
+    "name": "Carbon Obsidian",
+    "description": "234 icons (36 originals by @sel6012000 on X, completed with Muhamed's own apps in the same style). Converted to Cowabunga format.",
+    "url": "icon-themes/CarbonObsidian.zip",
+    "preview": "icon-theme-previews/CarbonObsidian.png",
+    "contact": {
+      "Twitter": "@sel6012000"
+    },
+    "version": "4.0"
   }
 ]
