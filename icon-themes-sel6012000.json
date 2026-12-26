@@ -208,5 +208,25 @@
       "Twitter": "@sel6012000"
     },
     "version": "4.0"
+  },
+  {
+    "name": "SimplyMinimalWhite",
+    "description": "5067 icons. Free Android SimplyMinimalWhite icon pack by @pizzapp_design converted to Cowabunga format (shapeless white glyph icons on dark (free Lite version of White Moonlight)), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/SimplyMinimalWhite.zip",
+    "preview": "icon-theme-previews/SimplyMinimalWhite.png",
+    "contact": {
+      "Twitter": "@pizzapp_design"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "PureEssenceBlack",
+    "description": "5067 icons. Free Android PureEssenceBlack icon pack by @pizzapp_design converted to Cowabunga format (shapeless black glyph icons on light (free Lite version of Dark Side Black)), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/PureEssenceBlack.zip",
+    "preview": "icon-theme-previews/PureEssenceBlack.png",
+    "contact": {
+      "Twitter": "@pizzapp_design"
+    },
+    "version": "1.0"
   }
 ]
