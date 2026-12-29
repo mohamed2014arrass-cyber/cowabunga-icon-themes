@@ -1,0 +1,22 @@
+[
+  {
+    "name": "DarkifyColor",
+    "description": "2053 icons. Free Android DarkifyColor icon pack by Mahmoud Zadah (mahmoudzadah.com, free on Google Play) converted to Cowabunga format (bold saturated color glyphs on a deep dark squircle), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/DarkifyColor.zip",
+    "preview": "icon-theme-previews/DarkifyColor.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "DarkifySolid",
+    "description": "2053 icons. Free Android DarkifySolid icon pack by Mahmoud Zadah (mahmoudzadah.com, free on Google Play) converted to Cowabunga format (white glyphs on a deep dark squircle, AMOLED style), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/DarkifySolid.zip",
+    "preview": "icon-theme-previews/DarkifySolid.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  }
+]
