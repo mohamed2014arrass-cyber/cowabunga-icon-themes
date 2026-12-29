@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Character Icons",
+    "description": "236 icons (59 original character-style icons mapped from a 60-icon pack, completed with Muhamed's own apps in the same cute gradient style. Converted to Cowabunga format.)",
+    "url": "icon-themes/CharacterIcons.zip",
+    "preview": "icon-theme-previews/CharacterIcons.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Blacked Out",
+    "description": "236 icons (48 original blacked-out monochrome icons, completed with Muhamed's own apps in the same black embossed style. Converted to Cowabunga format.)",
+    "url": "icon-themes/BlackedOut.zip",
+    "preview": "icon-theme-previews/BlackedOut.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "DarkifyColor",
+    "description": "2053 icons. Free Android DarkifyColor icon pack by Mahmoud Zadah (mahmoudzadah.com, free on Google Play) converted to Cowabunga format (bold saturated color glyphs on a deep dark squircle), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/DarkifyColor.zip",
+    "preview": "icon-theme-previews/DarkifyColor.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "DarkifySolid",
+    "description": "2053 icons. Free Android DarkifySolid icon pack by Mahmoud Zadah (mahmoudzadah.com, free on Google Play) converted to Cowabunga format (white glyphs on a deep dark squircle, AMOLED style), completed with Muhamed's own apps in the same style.",
+    "url": "icon-themes/DarkifySolid.zip",
+    "preview": "icon-theme-previews/DarkifySolid.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "RetroTech",
+    "description": "ثيم أصلي مستوحى من طراز الأجهزة الريترو التناظرية: كل تطبيق جهاز قديم بمعدن معتّق ومسامير ومفاتيح، وشعار التطبيق كبير وواضح في المنتصف. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/RetroTech.zip",
+    "preview": "icon-theme-previews/RetroTech.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "PuffyPillow",
+    "description": "ثيم أصلي: أيقونات وسادة منتفخة مخيطة بخلفيات متنوعة ورمز فروي بارز كبير. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/PuffyPillow.zip",
+    "preview": "icon-theme-previews/PuffyPillow.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "PuffyCutout",
+    "description": "ثيم أصلي: شعار التطبيق منتفخ كبالونة قماش مخيطة بدون مربع، على خلفية داكنة ثابتة. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/PuffyCutout.zip",
+    "preview": "icon-theme-previews/PuffyCutout.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "DarkFelt",
+    "description": "ثيم أصلي مستوحى من طراز اللباد الداكن: squircle أسود مخملي ورمز فروي ملون بارز كبير. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/DarkFelt.zip",
+    "preview": "icon-theme-previews/DarkFelt.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  }
+]
