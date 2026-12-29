@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Character Icons",
+    "description": "236 icons (59 original character-style icons mapped from a 60-icon pack, completed with Muhamed's own apps in the same cute gradient style. Converted to Cowabunga format.)",
+    "url": "icon-themes/CharacterIcons.zip",
+    "preview": "icon-theme-previews/CharacterIcons.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Blacked Out",
+    "description": "236 icons (48 original blacked-out monochrome icons, completed with Muhamed's own apps in the same black embossed style. Converted to Cowabunga format.)",
+    "url": "icon-themes/BlackedOut.zip",
+    "preview": "icon-theme-previews/BlackedOut.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  }
+]
