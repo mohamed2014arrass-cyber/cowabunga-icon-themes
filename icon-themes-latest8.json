@@ -78,5 +78,55 @@
       "GitHub": "@mohamed2014arrass-cyber"
     },
     "version": "1.0"
+  },
+  {
+    "name": "HairVelvet",
+    "description": "ثيم أصلي: squircle أسود بملمس خطوط الشعر ورمز فروي ملون بارز بحواف عميقة وتدرجات زاهية. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/HairVelvet.zip",
+    "preview": "icon-theme-previews/HairVelvet.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "ClearGlass",
+    "description": "ثيم أصلي: أيقونات مربعة زجاجية شفافة بتدرجات ملونة ورمز بارز بحواف عميقة على خلفية كحلية داكنة. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/ClearGlass.zip",
+    "preview": "icon-theme-previews/ClearGlass.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "PuffyColor",
+    "description": "ثيم أصلي: وسادة منتفخة مخيطة بخلفية زاهية بلون التطبيق ورمز أبيض فروي بارز بحواف عميقة. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/PuffyColor.zip",
+    "preview": "icon-theme-previews/PuffyColor.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "WhitePillow",
+    "description": "ثيم أصلي: وسادة بيضاء منتفخة مخيطة ورمز فروي ملون بارز بحواف عميقة. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/WhitePillow.zip",
+    "preview": "icon-theme-previews/WhitePillow.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "FrostedGlass",
+    "description": "ثيم أصلي: زجاج مصنفر ملون بتدرجات زاهية ورمز زجاجي فاتح بارز بحواف عميقة. يغطي 213 تطبيقًا.",
+    "url": "icon-themes/FrostedGlass.zip",
+    "preview": "icon-theme-previews/FrostedGlass.png",
+    "contact": {
+      "GitHub": "@mohamed2014arrass-cyber"
+    },
+    "version": "1.0"
   }
 ]
